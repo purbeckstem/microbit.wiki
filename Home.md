@@ -1,5 +1,11 @@
 Welcome to the Purbeck STEM microbit wiki!
 
+Jump to different sections:
+[Introduction](#Introduction)
+
+[Project ideas](#Project Ideas)
+
+# Introduction
 ## Choose your language
 Depending on your coding ability, you can code for the microbit in:
 [block based language](https://makecode.microbit.org/#) this is very much like scratch.
@@ -21,6 +27,7 @@ If coding on a Raspberry Pi, connect by cable.
 If you are coding from a mobile device, connect via bluetooth as directed via the app.  (You will need to hold A,B, and Reset buttons, then release Reset until it displays the unique signature pic)
 
 
+# Project Ideas
 
 ## Basic I/O projects
 [Let's Code Basic Lessons](https://microbit.org/en/2017-03-07-javascript-block-resources/#lessons_a)
