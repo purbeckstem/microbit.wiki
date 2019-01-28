@@ -1,11 +1,15 @@
 Welcome to the Purbeck STEM microbit wiki!
-##choose your language
+
+## Choose your language
 Depending on your coding ability, you can code for the microbit in:
-[block based language](https://makecode.microbit.org/#)
-[python language](https://codewith.mu/en/download)
+[block based language](https://makecode.microbit.org/#) this is very much like scratch.
+
+[python language](https://codewith.mu/en/download) A cut down version of python that runs natively on the bit.  
+
+[Scratch 3.0](https://llk.github.io/microbit-extension/iste18/).  You will need to install an extension, but otherwise adds the sensing capabilities of the microbit to the superb scratch interface.
 
 ## Coding your microbit
-You can code even if you don't have a microbit, as the Microsoft editor has a simulator built-in that allows you to test your code before uploading.  
+You can code even if you don't have a microbit, as the [Microsoft Editor](https://makecode.microbit.org/# has a simulator built-in that allows you to test your code before uploading.  
 This is recommended for most code anyway, as the microbit cannot display error codes for block-based languages.
 ## Connecting your microbit 
 
