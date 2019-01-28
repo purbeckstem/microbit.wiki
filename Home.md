@@ -3,7 +3,7 @@ Welcome to the Purbeck STEM microbit wiki!
 Jump to different sections:
 [Introduction](#Introduction)
 
-[Project ideas](#Project Ideas)
+[Project ideas](#ProjectIdeas)
 
 # Introduction
 ## Choose your language
@@ -27,7 +27,7 @@ If coding on a Raspberry Pi, connect by cable.
 If you are coding from a mobile device, connect via bluetooth as directed via the app.  (You will need to hold A,B, and Reset buttons, then release Reset until it displays the unique signature pic)
 
 
-# Project Ideas
+# ProjectIdeas
 
 ## Basic I/O projects
 [Let's Code Basic Lessons](https://microbit.org/en/2017-03-07-javascript-block-resources/#lessons_a)
