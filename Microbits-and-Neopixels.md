@@ -6,7 +6,7 @@ The Let's Code contains a code extension block that allows it to send precisely 
 
 ## Connecting the strip to the microbit.  
 Use the microbit edge connector.  You need to put the wires into the correct pins. 
-Pin** DI** on the LED strip needs to connect to **Pin 0** on the microbit edge connector. 
+Pin **DI** on the LED strip needs to connect to **Pin 0** on the microbit edge connector. 
 Pin **GND** on LED strip    needs to connect to  **0V** on the microbit edge connector
 Pin **V+** on the LED strip needs to connect to **pin** 3V on microbit edge connector. 
 
